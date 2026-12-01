@@ -1,0 +1,16 @@
+streamlit
+txtai
+transformers
+torch
+accelerate
+diffusers
+huggingface-hub
+PyPDF2
+googletrans==4.0.2
+deep-translator
+langdetect
+gtts
+ddgs
+Pillow
+scipy
+numpy

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+*.wav
+*.mp3
+doc_file.pdf
+user_histories.json
+summary_history.json
+.DS_Store
+Thumbs.db
